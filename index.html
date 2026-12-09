@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MegaKotoba — Política de privacidad / Privacy Policy</title>
+<link rel="icon" href="megakotoba-logo.png">
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1a1a1a; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .updated { color: #666; font-size: 0.9rem; margin-top: 0; }
+  a { color: #2A2350; }
+  footer { margin-top: 3rem; color: #888; font-size: 0.85rem; }
+  select#langSelect { font-size: 0.95rem; padding: 6px 10px; border-radius: 6px; border: 1px solid #ccc; background: #fff; }
+  .lang-block[hidden] { display: none; }
+  .site-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+  .site-header .logos { display: flex; gap: 10px; }
+  .site-header img { width: 44px; height: 44px; border-radius: 50%; display: block; image-rendering: pixelated; }
+</style>
+</head>
+<body>
+  <div class="site-header">
+    <div class="logos">
+      <img src="megakotoba-logo.png" alt="MegaKotoba" width="44" height="44">
+      <img src="mendelatech-chibi.png" alt="Mendelatech" width="44" height="44">
+    </div>
+    <select id="langSelect" aria-label="Idioma / Language">
+      <option value="es">Español</option>
+      <option value="en">English</option>
+    </select>
+  </div>
+
+  <div id="es" class="lang-block" lang="es">
+    <h1>Política de privacidad — MegaKotoba</h1>
+    <p class="updated">Última actualización: 7 de diciembre de 2026</p>
+
+    <h2>Sin cuenta, sin recopilación de datos personales</h2>
+    <p>MegaKotoba es un juego para un jugador para aprender los kanji del japonés que funciona en tu dispositivo. No requiere cuenta y no recopila, vende ni comparte tu información personal.</p>
+
+    <h2>Tu progreso se queda en tu dispositivo</h2>
+    <p>Lo que sabes de cada kanji (cuántas veces lo has visto y acertado) y tus ajustes (tiempo por kanji, idioma de los significados, sonido) se guardan únicamente en el almacenamiento privado de la app en tu dispositivo. No se sube nada a ningún servidor nuestro. Al desinstalar el juego, o al borrar sus datos desde los ajustes de Android, se eliminan. Si tienes activada la copia de seguridad del propio Android en tu cuenta de Google, Android puede incluir estos datos en esa copia personal para restaurarlos en un dispositivo nuevo; esa copia la gestiona Google en tu cuenta y nosotros no tenemos acceso a ella.</p>
+
+    <h2>Sin conexión a internet</h2>
+    <p>Todos los kanjis, criaturas, sonidos y gráficos van dentro de la app. El juego no pide permiso para usar internet y no se conecta a ningún servidor.</p>
+
+    <h2>Permisos</h2>
+    <p>La app no pide ningún permiso especial. No usa servicios de analítica, publicidad ni seguimiento, y no tiene anuncios.</p>
+
+    <h2>Menores</h2>
+    <p>MegaKotoba es apto para todas las edades. Como no recopila información personal de nadie, tampoco la recopila de menores.</p>
+
+    <h2>Aviso legal</h2>
+    <p>MegaKotoba es un juego independiente. Sus personajes y criaturas son creaciones originales de Mendelatech.</p>
+
+    <h2>Contacto</h2>
+    <p>¿Preguntas o solicitudes sobre tus datos? Escríbenos a <a href="mailto:mendelatech.greeting513@passinbox.com">mendelatech.greeting513@passinbox.com</a></p>
+  </div>
+
+  <div id="en" class="lang-block" lang="en" hidden>
+    <h1>Privacy Policy — MegaKotoba</h1>
+    <p class="updated">Last updated: December 7, 2026</p>
+
+    <h2>No account, no personal data collection</h2>
+    <p>MegaKotoba is a single-player game for learning Japanese kanji that runs on your device. It does not require an account, and it does not collect, sell, or share your personal information.</p>
+
+    <h2>Your progress stays on your device</h2>
+    <p>What you know about each kanji (how many times you have seen it and answered it correctly) and your settings (time per kanji, language of the meanings, sound) are stored only in the app's private storage on your device. Nothing is uploaded to any server of ours. Uninstalling the game, or clearing its data from Android's settings, deletes them. If you have turned on Android's own backup to your Google account, Android may include this data in that personal backup so it can be restored on a new device; that backup is managed by Google under your account, and we have no access to it.</p>
+
+    <h2>No internet connection</h2>
+    <p>All kanji, creatures, sounds and artwork are bundled inside the app. The game does not request internet access and does not connect to any server.</p>
+
+    <h2>Permissions</h2>
+    <p>The app requests no special permissions. No analytics, advertising, or tracking services are used, and there are no ads.</p>
+
+    <h2>Children</h2>
+    <p>MegaKotoba is suitable for all ages. Because it collects no personal information from anyone, it collects none from children either.</p>
+
+    <h2>Legal notice</h2>
+    <p>MegaKotoba is an independent game. All its characters and creatures are original creations of Mendelatech.</p>
+
+    <h2>Contact</h2>
+    <p>Questions or requests regarding your data? Contact: <a href="mailto:mendelatech.greeting513@passinbox.com">mendelatech.greeting513@passinbox.com</a></p>
+  </div>
+
+  <footer>MegaKotoba — Mendelatech</footer>
+
+<script>
+  const sel = document.getElementById('langSelect');
+  const blocks = document.querySelectorAll('.lang-block');
+  function show(lang) {
+    blocks.forEach(b => b.hidden = b.id !== lang);
+    document.documentElement.lang = lang;
+    sel.value = lang;
+  }
+  sel.addEventListener('change', () => show(sel.value));
+  const pref = (navigator.language || 'es').slice(0, 2);
+  show(pref === 'es' ? 'es' : 'en');
+</script>
+</body>
+</html>
