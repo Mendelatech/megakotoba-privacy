@@ -16,13 +16,14 @@
   .lang-block[hidden] { display: none; }
   .site-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
   .site-header .logos { display: flex; gap: 10px; }
-  .site-header img { width: 44px; height: 44px; border-radius: 50%; display: block; image-rendering: pixelated; }
+  .site-header img { width: 44px; height: 44px; border-radius: 50%; display: block; }
+  .site-header img.pixel { image-rendering: pixelated; }
 </style>
 </head>
 <body>
   <div class="site-header">
     <div class="logos">
-      <img src="megakotoba-logo.png" alt="MegaKotoba" width="44" height="44">
+      <img class="pixel" src="megakotoba-logo.png" alt="MegaKotoba" width="44" height="44">
       <img src="mendelatech-chibi.png" alt="Mendelatech" width="44" height="44">
     </div>
     <select id="langSelect" aria-label="Idioma / Language">
